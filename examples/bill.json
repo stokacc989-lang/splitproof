@@ -1,0 +1,1 @@
+{"people":["Treza","Ana","Budi"],"items":[{"name":"Nasi padang x3","price":"Rp135.000"},{"name":"Es teh","price":"Rp15.000","shared_by":["Treza","Ana"]},{"name":"Kopi","price":"28.000","weights":{"Budi":2,"Treza":1}}],"tax_percent":10,"service_percent":5,"discount_percent":10,"paid_by":"Treza"}
